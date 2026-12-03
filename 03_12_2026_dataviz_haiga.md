@@ -131,15 +131,12 @@ Pour réaliser ce projet, j'ai utilisé :
 
 Le dépôt GitHub contient les fichiers nécessaires pour utiliser l'application :
 
-- **app.R** : fichier contenant le code source complet de l'application R Shiny.
-- **DEP_conso_2011_ajd.csv** : fichier contenant les données de consommation d'électricité et de gaz utilisées dans le projet.
-- **image1energie.png à image6energie.png** : captures d'écran présentant les différentes parties de l'application.
+- [**app.R**](./app.R) : cliquer ici pour consulter le code source complet de l'application R Shiny.
+- [**DEP_conso_2011_ajd.csv**](./DEP_conso_2011_ajd.csv) : cliquer ici pour consulter et télécharger le fichier de données utilisé dans le projet.
+- **Captures d'écran :** image1energie.png à image6energie.png.
 
 Les fichiers `app.R` et `DEP_conso_2011_ajd.csv` doivent être placés dans le même dossier pour permettre le lancement de l'application.
 
-## 5. Présentation de l'application
-
-L'application contient un panneau de filtres et plusieurs onglets pour explorer les données.
 
 ### Les filtres
 
