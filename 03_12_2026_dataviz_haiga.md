@@ -1,94 +1,91 @@
 
-# DATA VISUALIZATION – INTÉGRITÉ DES VISUALISATIONS ET TABLEAU DE BORD INTERACTIF
+# DATA VISUALIZATION – ENERGIE FRANCE
 
-**Projet : ENERGIE FRANCE**  
-**Étudiante : Haiga**  
-**Formation : Sciences des données – Université Paris Cité**  
-**Date : 03 décembre 2026**
-
----
+**Étudiante :** Haiga  
+**Formation :** Sciences des données – Université Paris Cité  
+**Date :** 03 décembre 2026
 
 # PARTIE 1 – INTÉGRITÉ DES VISUALISATIONS
 
 ## Introduction
 
-Une visualisation de données doit représenter les informations de manière fidèle et compréhensible. Une mauvaise représentation peut déformer les résultats et conduire à des interprétations incorrectes.
+Une visualisation permet de comprendre plus facilement des données. Mais si un graphique est mal construit, il peut donner une mauvaise impression des résultats.
 
-Cette partie présente les règles 17 à 25 du support GoldenViz :
+Dans cette partie, je présente les règles 17 à 25 du support GoldenViz. Pour chaque règle, j'explique le problème, ses conséquences et comment l'éviter.
 
-https://goldenviz.org/fr/integrity.html
+Support : https://goldenviz.org/fr/integrity.html
 
 ## Règle 17 – Échelle appropriée
 
-**Problème :** Une échelle mal choisie peut amplifier ou minimiser visuellement les différences entre les valeurs.
+**Problème :** Une échelle mal choisie peut donner l'impression que les différences entre les valeurs sont plus grandes ou plus petites qu'elles ne le sont réellement.
 
-**Conséquence :** Le lecteur peut surestimer ou sous-estimer les écarts observés.
+**Conséquence :** Le lecteur risque de mal comprendre les écarts entre les données.
 
-**Correction :** Choisir une échelle adaptée aux données. Pour les graphiques en barres, utiliser généralement une base à zéro.
+**Correction :** Choisir une échelle adaptée. Pour un graphique en barres, il est généralement préférable de commencer à zéro.
 
 ## Règle 18 – Type de graphique
 
-**Problème :** Utiliser un graphique qui ne correspond pas à la nature des données ou à la question étudiée.
+**Problème :** Utiliser un graphique qui ne correspond pas aux données.
 
-**Conséquence :** La représentation peut rendre les comparaisons difficiles ou induire le lecteur en erreur.
+**Conséquence :** Les informations deviennent plus difficiles à comprendre et les comparaisons peuvent être trompeuses.
 
-**Correction :** Choisir le graphique selon l'objectif : courbes pour les évolutions temporelles, barres pour les comparaisons et histogrammes pour les distributions.
+**Correction :** Choisir le graphique selon ce que l'on veut montrer : une courbe pour une évolution, des barres pour comparer des catégories et un histogramme pour observer une distribution.
 
 ## Règle 19 – Qualité de la palette continue
 
-**Problème :** Une palette de couleurs continues mal choisie peut créer des contrastes artificiels.
+**Problème :** Utiliser des couleurs mal choisies pour représenter des valeurs numériques.
 
-**Conséquence :** Certaines valeurs peuvent sembler beaucoup plus différentes qu'elles ne le sont réellement.
+**Conséquence :** Certaines différences peuvent sembler plus importantes qu'elles ne le sont.
 
-**Correction :** Utiliser des palettes séquentielles pour représenter une progression et des palettes divergentes pour distinguer des valeurs autour d'un point central.
+**Correction :** Choisir une palette progressive et facile à lire. Les couleurs doivent permettre de comprendre les niveaux de valeurs.
 
 ## Règle 20 – Éviter les doubles axes
 
-**Problème :** Utiliser deux axes avec des échelles différentes dans un même graphique.
+**Problème :** Présenter deux séries avec deux axes différents sur le même graphique.
 
-**Conséquence :** Deux séries peuvent sembler évoluer de manière similaire simplement à cause du choix des échelles.
+**Conséquence :** Les deux séries peuvent sembler évoluer de la même façon alors que ce n'est pas forcément le cas.
 
-**Correction :** Privilégier des graphiques séparés lorsque les unités ou les ordres de grandeur sont différents.
+**Correction :** Utiliser de préférence deux graphiques séparés lorsque les unités ou les échelles sont différentes.
 
 ## Règle 21 – Base des aires
 
-**Problème :** Utiliser une base tronquée dans un graphique en aires.
+**Problème :** Utiliser une base incorrecte dans un graphique en aires.
 
-**Conséquence :** L'importance des variations peut être visuellement exagérée.
+**Conséquence :** Les surfaces peuvent donner une impression exagérée des variations.
 
-**Correction :** Utiliser une base cohérente et adaptée aux valeurs représentées.
+**Correction :** Choisir une base adaptée et vérifier que les surfaces représentent correctement les valeurs.
 
 ## Règle 22 – Rapport hauteur/largeur cohérent
 
-**Problème :** Choisir des proportions inadaptées pour un graphique.
+**Problème :** Donner au graphique des proportions trop grandes ou trop petites.
 
-**Conséquence :** Les variations peuvent sembler trop importantes ou trop faibles.
+**Conséquence :** Les évolutions peuvent sembler plus fortes ou plus faibles qu'elles ne le sont.
 
-**Correction :** Choisir des dimensions équilibrées qui facilitent la lecture des données.
+**Correction :** Choisir des dimensions équilibrées pour que les graphiques soient faciles à lire.
 
 ## Règle 23 – Qualité des classes d'histogramme
 
-**Problème :** Choisir un nombre ou une largeur de classes inadaptés dans un histogramme.
+**Problème :** Choisir trop ou trop peu de classes dans un histogramme.
 
-**Conséquence :** La distribution peut être mal représentée et certaines caractéristiques peuvent être masquées.
+**Conséquence :** La répartition des données peut être difficile à comprendre. Certaines informations peuvent disparaître.
 
-**Correction :** Choisir des classes adaptées à la quantité de données et à leur distribution.
+**Correction :** Choisir un nombre de classes adapté aux données et vérifier que la distribution reste lisible.
 
 ## Règle 24 – Cohérence des couleurs catégorielles
 
-**Problème :** Utiliser des couleurs différentes pour représenter une même catégorie dans plusieurs graphiques.
+**Problème :** Changer les couleurs d'une même catégorie d'un graphique à l'autre.
 
-**Conséquence :** Le lecteur peut avoir des difficultés à reconnaître les catégories.
+**Conséquence :** Le lecteur peut avoir du mal à reconnaître les catégories.
 
-**Correction :** Conserver une couleur stable pour chaque catégorie et utiliser une légende claire.
+**Correction :** Garder les mêmes couleurs pour les mêmes catégories dans tous les graphiques.
 
 ## Règle 25 – Référence zéro pour les valeurs divergentes
 
-**Problème :** Ne pas afficher clairement la référence zéro lorsque les données comportent des valeurs positives et négatives.
+**Problème :** Ne pas montrer clairement la valeur zéro lorsqu'un graphique contient des valeurs positives et négatives.
 
-**Conséquence :** Il devient difficile de distinguer les augmentations des diminutions.
+**Conséquence :** Il devient plus difficile de distinguer les augmentations et les diminutions.
 
-**Correction :** Afficher clairement la ligne de zéro et utiliser une échelle adaptée aux valeurs positives et négatives.
+**Correction :** Faire apparaître clairement la ligne zéro et choisir une échelle adaptée.
 
 ---
 
@@ -96,180 +93,183 @@ https://goldenviz.org/fr/integrity.html
 
 ## 1. Présentation du projet
 
-Le projet consiste à développer une application interactive avec **R Shiny** afin d'explorer la consommation annuelle d'électricité et de gaz en France.
+Pour cette partie, j'ai choisi le jeu de données sur la consommation d'électricité et de gaz en France.
 
-**Question d'analyse :**
+J'ai réalisé une application interactive avec **R Shiny**.
 
-Comment la consommation énergétique varie-t-elle selon les territoires, les secteurs d'activité et les années ?
+La question à laquelle je souhaite répondre est :
 
-L'application permet d'étudier :
-- L'évolution annuelle de la consommation énergétique.
-- Les différences entre les régions et les départements.
-- La répartition entre le gaz et l'électricité.
-- Les différences de consommation entre les secteurs d'activité.
+**Comment la consommation énergétique varie-t-elle selon les territoires, les secteurs d'activité et les années ?**
+
+Avec cette application, on peut comparer les consommations, observer leur évolution et explorer les différences entre les régions et les départements.
 
 ## 2. Source des données
 
-Les données proviennent de l'Agence ORE.
+Les données utilisées viennent de l'Agence ORE.
 
 **Jeu de données :** Consommation annuelle d'électricité et de gaz par département.
 
-Source : https://www.data.gouv.fr/datasets/consommation-annuelle-delectricite-et-gaz-par-departement
+Lien : https://www.data.gouv.fr/datasets/consommation-annuelle-delectricite-et-gaz-par-departement
 
 **Fichier utilisé :** `DEP_conso_2011_ajd.csv`
 
-## 3. Technologies utilisées
+## 3. Outils utilisés
 
-L'application a été développée avec :
-- **R** : langage de programmation.
-- **Shiny** : création de l'application interactive.
-- **dplyr** : manipulation des données.
-- **readr** : importation du fichier CSV.
-- **ggplot2** : création de graphiques.
-- **plotly** : visualisations interactives.
-- **DT** : affichage de tableaux interactifs.
-- **bslib** : mise en forme de l'interface.
-- **scales** : formatage des valeurs.
+Pour réaliser ce projet, j'ai utilisé :
 
-## 4. Fonctionnement de l'application
+- **R** pour programmer et préparer les données.
+- **Shiny** pour créer l'application interactive.
+- **dplyr** pour manipuler les données.
+- **readr** pour importer le fichier CSV.
+- **ggplot2** pour créer les graphiques.
+- **plotly** pour rendre les graphiques interactifs.
+- **DT** pour afficher les données dans un tableau.
+- **bslib** pour personnaliser l'interface.
+- **scales** pour présenter les valeurs plus clairement.
 
-L'application est organisée autour d'un panneau de filtres et de quatre onglets d'analyse.
+## 4. Présentation de l'application
 
-### Les filtres d'analyse
+L'application contient un panneau de filtres et plusieurs onglets pour explorer les données.
 
-Le panneau latéral permet de personnaliser l'exploration des données.
+### Les filtres
 
-**Période étudiée :** sélection d'une ou plusieurs années entre 2011 et 2025.
+Dans le panneau de gauche, plusieurs filtres permettent de choisir les données à afficher.
 
-**Type d'énergie :** sélection du gaz, de l'électricité ou de toutes les filières.
+- **Année :** choisir la période que l'on souhaite étudier.
+- **Type d'énergie :** choisir le gaz, l'électricité ou les deux.
+- **Région :** sélectionner une région.
+- **Département :** sélectionner un département.
+- **Réinitialisation :** revenir aux filtres de départ.
 
-**Région :** sélection d'une région pour affiner l'analyse territoriale.
-
-**Département :** sélection d'un département pour étudier plus précisément sa consommation.
-
-**Réinitialiser les filtres :** permet de revenir à la sélection initiale.
+Ces filtres permettent de modifier les graphiques selon les choix effectués et de faire des comparaisons plus précises.
 
 ### Onglet 1 – Vue générale
 
-![Vue générale de l'application ENERGIE FRANCE](image1energie.png)
+![Capture 1 – Vue générale de l'application](image1energie.png)
 
-La vue générale présente quatre indicateurs principaux :
+Cette première capture montre la page d'accueil de l'application.
 
-- Consommation totale.
-- Nombre de départements représentés.
-- Nombre de sites recensés.
-- Nombre d'années sélectionnées.
+On y retrouve quatre indicateurs :
+- La consommation totale.
+- Le nombre de départements.
+- Le nombre de sites.
+- Le nombre d'années sélectionnées.
 
-Elle présente également un graphique en courbes permettant de comparer l'évolution annuelle de la consommation de gaz et d'électricité.
+Un graphique en courbes permet aussi de suivre l'évolution de la consommation de gaz et d'électricité au fil des années.
 
-![Répartition énergétique et consommation par secteur](image2energie.png)
+![Capture 2 – Répartition par énergie et consommation par secteur](image2energie.png)
 
-Cette capture présente deux visualisations complémentaires :
+Cette deuxième capture présente deux graphiques.
 
-**Répartition par énergie :** le graphique en anneau compare les parts du gaz et de l'électricité. Dans la vue présentée, le gaz représente 51,4 % et l'électricité 48,6 %.
+Le premier est un graphique en anneau qui compare la part du gaz et celle de l'électricité. Dans la vue présentée, le gaz représente 51,4 % et l'électricité 48,6 %.
 
-**Consommation par secteur :** le graphique en barres horizontales compare les consommations de l'industrie, du résidentiel, du tertiaire, de l'agriculture et de la catégorie inconnue.
+Le deuxième graphique compare la consommation selon les secteurs : industrie, résidentiel, tertiaire, agriculture et catégorie inconnue.
 
-Ces visualisations permettent de comprendre la répartition de la consommation énergétique.
+Ces deux graphiques permettent de mieux voir la répartition de la consommation énergétique.
 
 ### Onglet 2 – Territoires
 
-![Classement des 15 départements les plus consommateurs](image3energie.png)
+![Capture 3 – Classement des 15 départements les plus consommateurs](image3energie.png)
 
-Cet onglet permet de comparer les consommations entre les départements.
+Cette capture présente les 15 départements qui consomment le plus.
 
-Le graphique présente les 15 départements ayant les consommations totales les plus élevées.
+Dans le résultat affiché, le Nord arrive en première position, suivi des Bouches-du-Rhône et de la Seine-Maritime.
 
-Dans la capture présentée, le Nord arrive en première position, suivi des Bouches-du-Rhône et de la Seine-Maritime.
+Ce classement permet de repérer rapidement les départements ayant les consommations les plus importantes.
 
-Cette représentation permet d'identifier les territoires ayant les consommations les plus importantes.
+![Capture 4 – Comparaison entre les régions](image4energie.png)
 
-![Comparaison de la consommation entre les régions](image4energie.png)
-
-Cette visualisation compare la consommation totale des différentes régions françaises.
+Ce graphique compare la consommation totale entre les régions françaises.
 
 Dans la vue présentée, l'Île-de-France arrive en tête, suivie des Hauts-de-France, d'Auvergne-Rhône-Alpes et du Grand Est.
 
-Elle permet de repérer les différences de consommation entre les régions.
+Il permet de voir les différences de consommation entre les régions.
 
 ### Onglet 3 – Secteurs
 
-![Analyse sectorielle de la consommation énergétique](image5energie.png)
+![Capture 5 – Consommation par secteur d'activité](image5energie.png)
 
-Cet onglet permet d'étudier la consommation énergétique selon les grands secteurs d'activité.
+Cette capture présente la consommation selon les différents secteurs d'activité.
 
-Le graphique présente les catégories suivantes :
-- Industrie.
-- Résidentiel.
-- Tertiaire.
-- Agriculture.
-- Inconnu.
+On retrouve :
+- L'industrie.
+- Le résidentiel.
+- Le tertiaire.
+- L'agriculture.
+- La catégorie inconnue.
 
-Dans la vue présentée, l'industrie et le résidentiel représentent les consommations les plus importantes, devant le tertiaire.
+Dans le graphique affiché, l'industrie et le résidentiel représentent les consommations les plus importantes, devant le tertiaire.
 
-Cette représentation facilite la comparaison entre les secteurs.
+Cette vue permet de comparer plus facilement les secteurs.
 
 ### Onglet 4 – Données
 
-Cet onglet permet de consulter les données sous forme de tableau interactif.
+![Capture 6 – Tableau des données](image6energie.png)
 
-Il complète les graphiques en donnant accès aux informations utilisées dans l'analyse et permet d'examiner les données correspondant aux filtres sélectionnés.
+Cette dernière capture montre le tableau de données de l'application.
 
-## 5. Règles d'intégrité graphique appliquées
+Il permet de consulter les informations utilisées pour construire les graphiques. On peut ainsi retrouver les données et examiner plus précisément les résultats.
 
-Les choix de visualisation de l'application s'appuient sur les règles étudiées dans le support GoldenViz.
+Cette partie complète les graphiques : elle permet de passer d'une vue visuelle à une consultation plus détaillée des données.
 
-| Règle | Application dans le projet |
+## 5. Règles d'intégrité graphique utilisées
+
+Pour construire mon tableau de bord, j'ai fait attention à plusieurs règles étudiées dans le support GoldenViz.
+
+| Règle | Application dans mon projet |
 |---|---|
-| Règle 17 – Échelle appropriée | Utilisation d'échelles adaptées pour faciliter la comparaison des consommations. |
-| Règle 18 – Type de graphique | Courbes pour les évolutions annuelles, barres pour les comparaisons et anneau pour la répartition énergétique. |
-| Règle 20 – Éviter les doubles axes | Les comparaisons sont présentées sans double axe afin d'éviter les interprétations trompeuses. |
-| Règle 22 – Rapport hauteur/largeur cohérent | Les graphiques disposent d'espaces adaptés pour faciliter la lecture. |
-| Règle 24 – Cohérence des couleurs catégorielles | Le gaz est représenté en orange et l'électricité en bleu dans les visualisations énergétiques. |
+| Règle 17 – Échelle appropriée | Les échelles sont choisies pour faciliter la comparaison des consommations. |
+| Règle 18 – Type de graphique | J'utilise des courbes pour les évolutions, des barres pour les comparaisons et un anneau pour la répartition. |
+| Règle 20 – Éviter les doubles axes | Les graphiques ne reposent pas sur deux axes différents pour comparer les séries. |
+| Règle 22 – Rapport hauteur/largeur cohérent | Les graphiques sont présentés dans des dimensions qui facilitent leur lecture. |
+| Règle 24 – Cohérence des couleurs catégorielles | Le gaz est représenté en orange et l'électricité en bleu pour les reconnaître facilement. |
 
-### Règles non directement mobilisées
+### Les autres règles
 
-Certaines règles sont moins directement concernées par les graphiques choisis :
+Les règles 19, 21, 23 et 25 sont moins directement concernées par les graphiques de mon application :
 
-- **Règle 19 :** aucune palette continue n'est utilisée pour représenter une variable numérique.
-- **Règle 21 :** aucun graphique en aires n'est utilisé.
-- **Règle 23 :** aucun histogramme n'est utilisé.
-- **Règle 25 :** les graphiques présentés ne représentent pas de valeurs positives et négatives autour de zéro.
+- La règle 19 concerne surtout les palettes continues de couleurs.
+- La règle 21 concerne les graphiques en aires, que je n'ai pas utilisés.
+- La règle 23 concerne les histogrammes, qui ne sont pas présents dans mon tableau de bord.
+- La règle 25 concerne les valeurs positives et négatives autour de zéro.
 
-## 6. Résultats et interprétation
+## 6. Résultats et observations
 
-L'exploration des données permet de faire ressortir plusieurs constats dans les captures présentées.
+En regardant les graphiques, plusieurs observations ressortent.
 
-**Répartition énergétique :** le gaz représente 51,4 % de la consommation affichée, contre 48,6 % pour l'électricité. Les deux filières présentent donc des parts relativement proches.
+**La répartition entre les énergies :** dans la vue présentée, le gaz représente 51,4 % et l'électricité 48,6 %. Les deux parts sont donc assez proches.
 
-**Différences entre départements :** le classement met en évidence des consommations importantes dans le Nord, les Bouches-du-Rhône et la Seine-Maritime.
+**Les départements :** le classement montre que le Nord, les Bouches-du-Rhône et la Seine-Maritime font partie des départements ayant les consommations les plus élevées dans la sélection affichée.
 
-**Différences entre régions :** l'Île-de-France présente la consommation totale la plus élevée dans la vue affichée.
+**Les régions :** l'Île-de-France arrive en première position dans la comparaison présentée.
 
-**Différences entre secteurs :** l'industrie et le résidentiel présentent les consommations les plus importantes dans le graphique sectoriel.
+**Les secteurs :** l'industrie et le résidentiel sont les secteurs qui ressortent le plus dans le graphique.
 
-**Évolution annuelle :** le graphique en courbes permet de comparer les variations annuelles du gaz et de l'électricité. Les filtres permettent d'affiner cette analyse selon la période et le territoire sélectionnés.
+**L'évolution dans le temps :** le graphique en courbes permet de comparer les variations du gaz et de l'électricité selon les années.
 
-Ces observations montrent l'intérêt de croiser les dimensions temporelles, géographiques et sectorielles pour comprendre la consommation énergétique.
+Les filtres sont utiles pour approfondir ces observations et vérifier si les résultats changent selon la période ou le territoire choisi.
+
+Il faut toutefois garder à l'esprit que les consommations totales dépendent aussi de la taille des territoires et du nombre de sites. Une consommation totale élevée ne signifie donc pas forcément qu'un habitant consomme davantage.
 
 ## 7. Conclusion
 
-Ce projet a permis de développer un tableau de bord interactif avec R Shiny consacré à l'exploration des consommations d'électricité et de gaz en France.
+Ce travail m'a permis de réaliser une application interactive avec R Shiny et de mettre en pratique les notions vues en cours.
 
-Les filtres facilitent l'exploration des données et les différentes visualisations permettent de comparer les évolutions annuelles, les territoires et les secteurs d'activité.
+J'ai pu travailler sur des données réelles concernant la consommation d'électricité et de gaz en France.
 
-Le projet met également en pratique plusieurs règles d'intégrité graphique afin de proposer des représentations lisibles et de limiter les interprétations trompeuses.
+Les filtres et les graphiques permettent d'explorer les données sous plusieurs angles : les années, les régions, les départements et les secteurs d'activité.
+
+J'ai également fait attention à plusieurs règles d'intégrité graphique pour que les résultats soient plus faciles à lire et à comprendre.
 
 ## 8. Installation et lancement de l'application
 
 ### Prérequis
 
-- R.
-- RStudio.
+Il faut avoir installé R et RStudio.
 
-### Installation des packages
+### Installer les packages
 
-Exécuter dans la console RStudio :
+Dans la console RStudio, exécuter :
 
 ```r
 install.packages(c(
@@ -284,20 +284,19 @@ install.packages(c(
 ))
 ```
 
-### Lancement
+### Lancer l'application
 
 1. Télécharger le dépôt GitHub.
 2. Ouvrir le dossier du projet dans RStudio.
-3. Vérifier que `app.R` et `DEP_conso_2011_ajd.csv` sont dans le même dossier.
-4. Exécuter :
+3. Vérifier que le fichier `app.R` et le fichier `DEP_conso_2011_ajd.csv` sont dans le même dossier.
+4. Exécuter la commande :
 
 ```r
 shiny::runApp()
 ```
 
-L'application s'ouvre alors dans le navigateur.
+L'application s'ouvrira dans le navigateur.
 
 ---
 
 **Projet réalisé dans le cadre de l'exercice pratique Data Visualization – Université Paris Cité.**
-
