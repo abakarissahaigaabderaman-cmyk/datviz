@@ -2,7 +2,7 @@
 # DATA VISUALIZATION – ENERGIE FRANCE
 
 **Étudiante :** Haiga  
-**Formation :** Sciences des données – Université Paris Cité  
+**Formation :** BUT 3 Sciences des données FA  VCOD GROUPE 33 – Université Paris Cité  
 **Date :** 03 décembre 2026
 
 # PARTIE 1 – INTÉGRITÉ DES VISUALISATIONS
@@ -127,7 +127,17 @@ Pour réaliser ce projet, j'ai utilisé :
 - **bslib** pour personnaliser l'interface.
 - **scales** pour présenter les valeurs plus clairement.
 
-## 4. Présentation de l'application
+## 4. Fichiers du projet
+
+Le dépôt GitHub contient les fichiers nécessaires pour utiliser l'application :
+
+- **app.R** : fichier contenant le code source complet de l'application R Shiny.
+- **DEP_conso_2011_ajd.csv** : fichier contenant les données de consommation d'électricité et de gaz utilisées dans le projet.
+- **image1energie.png à image6energie.png** : captures d'écran présentant les différentes parties de l'application.
+
+Les fichiers `app.R` et `DEP_conso_2011_ajd.csv` doivent être placés dans le même dossier pour permettre le lancement de l'application.
+
+## 5. Présentation de l'application
 
 L'application contient un panneau de filtres et plusieurs onglets pour explorer les données.
 
@@ -150,6 +160,7 @@ Ces filtres permettent de modifier les graphiques selon les choix effectués et 
 Cette première capture montre la page d'accueil de l'application.
 
 On y retrouve quatre indicateurs :
+
 - La consommation totale.
 - Le nombre de départements.
 - Le nombre de sites.
@@ -192,6 +203,7 @@ Il permet de voir les différences de consommation entre les régions.
 Cette capture présente la consommation selon les différents secteurs d'activité.
 
 On retrouve :
+
 - L'industrie.
 - Le résidentiel.
 - Le tertiaire.
@@ -212,7 +224,7 @@ Il permet de consulter les informations utilisées pour construire les graphique
 
 Cette partie complète les graphiques : elle permet de passer d'une vue visuelle à une consultation plus détaillée des données.
 
-## 5. Règles d'intégrité graphique utilisées
+## 6. Règles d'intégrité graphique utilisées
 
 Pour construire mon tableau de bord, j'ai fait attention à plusieurs règles étudiées dans le support GoldenViz.
 
@@ -233,7 +245,7 @@ Les règles 19, 21, 23 et 25 sont moins directement concernées par les graphiqu
 - La règle 23 concerne les histogrammes, qui ne sont pas présents dans mon tableau de bord.
 - La règle 25 concerne les valeurs positives et négatives autour de zéro.
 
-## 6. Résultats et observations
+## 7. Résultats et observations
 
 En regardant les graphiques, plusieurs observations ressortent.
 
@@ -251,7 +263,7 @@ Les filtres sont utiles pour approfondir ces observations et vérifier si les r�
 
 Il faut toutefois garder à l'esprit que les consommations totales dépendent aussi de la taille des territoires et du nombre de sites. Une consommation totale élevée ne signifie donc pas forcément qu'un habitant consomme davantage.
 
-## 7. Conclusion
+## 8. Conclusion
 
 Ce travail m'a permis de réaliser une application interactive avec R Shiny et de mettre en pratique les notions vues en cours.
 
@@ -261,7 +273,7 @@ Les filtres et les graphiques permettent d'explorer les données sous plusieurs 
 
 J'ai également fait attention à plusieurs règles d'intégrité graphique pour que les résultats soient plus faciles à lire et à comprendre.
 
-## 8. Installation et lancement de l'application
+## 9. Installation et lancement de l'application
 
 ### Prérequis
 
@@ -300,3 +312,6 @@ L'application s'ouvrira dans le navigateur.
 ---
 
 **Projet réalisé dans le cadre de l'exercice pratique Data Visualization – Université Paris Cité.**
+
+
+
